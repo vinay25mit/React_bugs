@@ -1,0 +1,6 @@
+Cannot find module 'ajv/dist/compile/codegen'
+Require stack:
+
+Solution: npm install --save-dev ajv@^7
+
+Link : https://github.com/jhipster/generator-jhipster/issues/14492#issuecomment-810548947
